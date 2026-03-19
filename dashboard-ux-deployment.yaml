@@ -1,0 +1,51 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: dashboard-ux
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: dashboard-ux
+  template:
+    metadata:
+      labels:
+        app: dashboard-ux
+    spec:
+      containers:
+        - name: dashboard-ux
+          image: registry.wisecan.com/com.wisecan.dashboard.ux:20260129113627
+          ports:
+            - containerPort: 3000
+          
+          securityContext:
+            runAsNonRoot: true
+            runAsUser: 1000
+            runAsGroup: 1000
+            allowPrivilegeEscalation: false
+            privileged: false
+            readOnlyRootFilesystem: false
+            capabilities:
+              drop:
+                 - ALL
+
+          resources:
+            requests:
+              cpu: "100m"
+              memory: "256Mi"
+            limits:
+              cpu: "500m"
+              memory: "512Mi"
+
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: dashboard-ux-service
+spec:
+  selector:
+    app: dashboard-ux
+  ports:
+    - protocol: TCP
+      port: 3000
+      targetPort: 3000

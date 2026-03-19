@@ -1,0 +1,35 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: auto-router-deployment
+  labels:
+    app: auto-router
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: auto-router
+  template:
+    metadata:
+      labels:
+        app: auto-router
+    spec:
+      containers:
+        - name: auto-router
+          image: registry.wisecan.com/com.wisecan.auto.router:20251103104238
+          ports:
+            - containerPort: 8080   # 실제 실행 포트
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: auto-router-service
+spec:
+  selector:
+    app: auto-router
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 80
+  type: ClusterIP
+

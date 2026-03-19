@@ -1,0 +1,41 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: webpush
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: webpush
+  template:
+    metadata:
+      labels:
+        app: webpush
+    spec:
+      hostAliases:
+        - ip: "10.42.0.1"
+          hostnames:
+            - "hostapp.local"
+      containers:
+        - name: webpush
+          image: registry.wisecan.com/com.wisecan.push.web:20250804023735
+          ports:
+            - containerPort: 8085
+          env:
+            - name: APP_CONFIG_DATABASE_HOST
+              value: hostapp.local:3346
+            - name: SPRING_PROFILES_ACTIVE
+              value: k3s
+
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: webpush-api-service
+spec:
+  selector:
+    app: webpush
+  ports:
+    - protocol: TCP
+      port: 8085
+      targetPort: 8085

@@ -1,0 +1,46 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: dashboard-api-queue
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: dashboard-api-queue
+  template:
+    metadata:
+      labels:
+        app: dashboard-api-queue
+    spec:
+      hostAliases:
+        - ip: "10.42.0.1"
+          hostnames:
+            - "hostapp.local"
+      containers:
+        - name: dashboard-api
+          image: registry.wisecan.com/com.wisecan.dashboard.api:20260108114139
+        #          image: registry.wisecan.com/com.wisecan.dashboard.api:20250806094339
+          ports:
+            - containerPort: 8083
+          env:
+            - name: SPRING_DATASOURCE_URL
+              value: r2dbc:mariadb://monitoring:monitoring%23wisecan1%21%40@hostapp.local:3306/monitoring?useSSL=false&TimeZone=Asia/Seoul
+            - name: APP_CLIENT_WEBPUSH_URL
+              value: http://webpush-api-service
+            - name: APP_CLIENT_WEBPUSH_URI
+              value: /api/v1
+            - name: SPRING_PROFILES_ACTIVE
+              value: prod
+
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: dashboard-api-service-queue
+spec:
+  selector:
+    app: dashboard-api-queue
+  ports:
+    - protocol: TCP
+      port: 8083
+      targetPort: 8083

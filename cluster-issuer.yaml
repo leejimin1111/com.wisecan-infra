@@ -1,0 +1,16 @@
+# cluster-issuer.yaml
+apiVersion: cert-manager.io/v1
+kind: ClusterIssuer
+metadata:
+  name: letsencrypt-http
+spec:
+  acme:
+    email: sysop@wisecan.com               # 🔁 인증서 발급 관련 이메일
+    server: https://acme-v02.api.letsencrypt.org/directory
+    privateKeySecretRef:
+      name: letsencrypt-http-private-key
+    solvers:
+      - http01:
+          ingress:
+            class: traefik                # ingress class 이름 (Traefik이면 "traefik")
+

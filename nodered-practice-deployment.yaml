@@ -1,0 +1,35 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: nodered-practice
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: nodered-practice
+  template:
+    metadata:
+      labels:
+        app: nodered-practice
+    spec:
+      hostAliases:
+        - ip: "10.42.0.1"
+          hostnames:
+            - "hostapp.local"
+      containers:
+        - name: nodered
+          image: nodered/node-red
+          ports:
+            - containerPort: 1880
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: nodered-service-practice
+spec:
+  selector:
+    app: nodered-practice
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 1880

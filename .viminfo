@@ -1,0 +1,467 @@
+# 이 viminfo 파일은 빔이 만든 것입니다 Vim 8.0.
+# 조심만 한다면 고칠 수도 있습니다!
+
+# Viminfo version
+|1,4
+
+# 이 파일이 저장되었을 때의 'encoding'의 값
+*encoding=utf-8
+
+
+# hlsearch on (H) or off (h):
+~H
+# Last Search Pattern:
+~MSle0~/\<ip\>
+
+# 마지막으로 바꾼 문자열:
+$
+
+# 명령 행 히스토리 (새것부터 오래된 것 순):
+:q!
+|2,0,1768867825,,"q!"
+:wq!
+|2,0,1768813938,,"wq!"
+:w!
+|2,0,1767840000,,"w!"
+:q
+|2,0,1765844173,,"q"
+:Q
+|2,0,1765774660,,"Q"
+:qa!
+|2,0,1765774592,,"qa!"
+:wq
+|2,0,1761706848,,"wq"
+:i
+|2,0,1760340179,,"i"
+:ㅂㅂㅂㅂㅂㅂㅂㅂㅂ
+|2,0,1759380174,,"ㅂㅂㅂㅂㅂㅂㅂㅂㅂ"
+:!
+|2,0,1759313678,,"!"
+:w
+|2,0,1757637335,,"w"
+:Q!
+|2,0,1757489018,,"Q!"
+:P
+|2,0,1757489015,,"P"
+
+# 찾을 문자열 히스토리 (새것부터 오래된 것 순):
+? @$
+|2,1,1767945668,,"@$"
+? \<ip\>
+|2,1,1759366150,,"\\<ip\\>"
+? \<nginx\>
+|2,1,1757638628,,"\\<nginx\\>"
+??\a
+|2,1,1755506971,63,"\\a"
+?/qhdks
+|2,1,1754634131,47,"qhdks"
+?/admin
+|2,1,1754634111,47,"admin"
+
+# 표현 히스토리 (새것부터 오래된 것 순):
+
+# 입력 행 히스토리 (새것부터 오래된 것 순):
+
+# 디버그 행 히스토리 (새것부터 오래된 것 순):
+
+# 레지스터:
+""0	LINE	0
+	      - 1.234.42.128/27
+|3,1,0,1,1,0,1767945668,"      - 1.234.42.128/27"
+"1	LINE	0
+	      - 1.234.42.128/27
+|3,0,1,1,1,0,1756229569,"      - 1.234.42.128/27"
+"2	LINE	0
+	      depth: 5
+|3,0,2,1,1,0,1756226457,"      depth: 5"
+"3	LINE	0
+	    ipStrategy:
+|3,0,3,1,1,0,1756226457,"    ipStrategy:"
+"4	LINE	0
+	      - 1.234.42.132
+|3,0,4,1,1,0,1756226442,"      - 1.234.42.132"
+"5	LINE	0
+	      - 1.234.42.128/27
+|3,0,5,1,1,0,1756226442,"      - 1.234.42.128/27"
+"6	LINE	0
+	      - 192.168.5.0/24
+|3,0,6,1,1,0,1756226441,"      - 192.168.5.0/24"
+"7	LINE	0
+	      - 125.131.220.109
+|3,0,7,1,1,0,1756226441,"      - 125.131.220.109"
+"8	LINE	0
+	      - 0.0.0.0/0
+|3,0,8,1,1,0,1756225126,"      - 0.0.0.0/0"
+"9	LINE	0
+	                  number: 8085
+|3,0,9,1,1,0,1755734901,"                  number: 8085"
+"-	CHAR	0
+	jar 
+|3,0,36,0,1,0,1755570775,"jar "
+
+# 파일 마크:
+'0  16  24  ~/dashboard-api-deployment.yaml
+|4,48,16,24,1768867825,"~/dashboard-api-deployment.yaml"
+'1  21  77  ~/dashboard-queue-deployment.yaml
+|4,49,21,77,1768813955,"~/dashboard-queue-deployment.yaml"
+'2  1  0  ~/dashboard-queue-ingress.yaml
+|4,50,1,0,1768813938,"~/dashboard-queue-ingress.yaml"
+'3  21  77  ~/dashboard-queue-deployment.yaml
+|4,51,21,77,1768813927,"~/dashboard-queue-deployment.yaml"
+'4  16  24  ~/dashboard-api-deployment.yaml
+|4,52,16,24,1768813446,"~/dashboard-api-deployment.yaml"
+'5  21  77  ~/dashboard-queue-deployment.yaml
+|4,53,21,77,1767946312,"~/dashboard-queue-deployment.yaml"
+'6  21  77  ~/dashboard-queue-deployment.yaml
+|4,54,21,77,1767946312,"~/dashboard-queue-deployment.yaml"
+'7  21  77  ~/dashboard-queue-deployment.yaml
+|4,55,21,77,1767946293,"~/dashboard-queue-deployment.yaml"
+'8  21  77  ~/dashboard-queue-deployment.yaml
+|4,56,21,77,1767946293,"~/dashboard-queue-deployment.yaml"
+'9  21  77  ~/dashboard-queue-deployment.yaml
+|4,57,21,77,1767946293,"~/dashboard-queue-deployment.yaml"
+
+# 점프목록 (새것이 먼저):
+-'  16  24  ~/dashboard-api-deployment.yaml
+|4,39,16,24,1768867825,"~/dashboard-api-deployment.yaml"
+-'  21  77  ~/dashboard-queue-deployment.yaml
+|4,39,21,77,1768813955,"~/dashboard-queue-deployment.yaml"
+-'  21  77  ~/dashboard-queue-deployment.yaml
+|4,39,21,77,1768813955,"~/dashboard-queue-deployment.yaml"
+-'  1  0  ~/dashboard-queue-ingress.yaml
+|4,39,1,0,1768813938,"~/dashboard-queue-ingress.yaml"
+-'  1  0  ~/dashboard-queue-ingress.yaml
+|4,39,1,0,1768813938,"~/dashboard-queue-ingress.yaml"
+-'  1  0  ~/dashboard-queue-ingress.yaml
+|4,39,1,0,1768813938,"~/dashboard-queue-ingress.yaml"
+-'  1  0  ~/dashboard-queue-ingress.yaml
+|4,39,1,0,1768813938,"~/dashboard-queue-ingress.yaml"
+-'  21  77  ~/dashboard-queue-deployment.yaml
+|4,39,21,77,1768813927,"~/dashboard-queue-deployment.yaml"
+-'  21  77  ~/dashboard-queue-deployment.yaml
+|4,39,21,77,1768813927,"~/dashboard-queue-deployment.yaml"
+-'  21  77  ~/dashboard-queue-deployment.yaml
+|4,39,21,77,1768813927,"~/dashboard-queue-deployment.yaml"
+-'  21  77  ~/dashboard-queue-deployment.yaml
+|4,39,21,77,1768813927,"~/dashboard-queue-deployment.yaml"
+-'  16  24  ~/dashboard-api-deployment.yaml
+|4,39,16,24,1768813446,"~/dashboard-api-deployment.yaml"
+-'  16  24  ~/dashboard-api-deployment.yaml
+|4,39,16,24,1768813446,"~/dashboard-api-deployment.yaml"
+-'  16  24  ~/dashboard-api-deployment.yaml
+|4,39,16,24,1768813446,"~/dashboard-api-deployment.yaml"
+-'  16  24  ~/dashboard-api-deployment.yaml
+|4,39,16,24,1768813446,"~/dashboard-api-deployment.yaml"
+-'  16  24  ~/dashboard-api-deployment.yaml
+|4,39,16,24,1768813446,"~/dashboard-api-deployment.yaml"
+-'  16  24  ~/dashboard-api-deployment.yaml
+|4,39,16,24,1768813446,"~/dashboard-api-deployment.yaml"
+-'  16  24  ~/dashboard-api-deployment.yaml
+|4,39,16,24,1768813446,"~/dashboard-api-deployment.yaml"
+-'  16  24  ~/dashboard-api-deployment.yaml
+|4,39,16,24,1768813446,"~/dashboard-api-deployment.yaml"
+-'  21  77  ~/dashboard-queue-deployment.yaml
+|4,39,21,77,1767946312,"~/dashboard-queue-deployment.yaml"
+-'  21  77  ~/dashboard-queue-deployment.yaml
+|4,39,21,77,1767946312,"~/dashboard-queue-deployment.yaml"
+-'  21  77  ~/dashboard-queue-deployment.yaml
+|4,39,21,77,1767946312,"~/dashboard-queue-deployment.yaml"
+-'  21  77  ~/dashboard-queue-deployment.yaml
+|4,39,21,77,1767946312,"~/dashboard-queue-deployment.yaml"
+-'  21  77  ~/dashboard-queue-deployment.yaml
+|4,39,21,77,1767946312,"~/dashboard-queue-deployment.yaml"
+-'  21  77  ~/dashboard-queue-deployment.yaml
+|4,39,21,77,1767946312,"~/dashboard-queue-deployment.yaml"
+-'  21  77  ~/dashboard-queue-deployment.yaml
+|4,39,21,77,1767946312,"~/dashboard-queue-deployment.yaml"
+-'  21  77  ~/dashboard-queue-deployment.yaml
+|4,39,21,77,1767946312,"~/dashboard-queue-deployment.yaml"
+-'  21  77  ~/dashboard-queue-deployment.yaml
+|4,39,21,77,1767946293,"~/dashboard-queue-deployment.yaml"
+-'  21  77  ~/dashboard-queue-deployment.yaml
+|4,39,21,77,1767946293,"~/dashboard-queue-deployment.yaml"
+-'  21  77  ~/dashboard-queue-deployment.yaml
+|4,39,21,77,1767946293,"~/dashboard-queue-deployment.yaml"
+-'  21  77  ~/dashboard-queue-deployment.yaml
+|4,39,21,77,1767946293,"~/dashboard-queue-deployment.yaml"
+-'  21  77  ~/dashboard-queue-deployment.yaml
+|4,39,21,77,1767946293,"~/dashboard-queue-deployment.yaml"
+-'  21  77  ~/dashboard-queue-deployment.yaml
+|4,39,21,77,1767946293,"~/dashboard-queue-deployment.yaml"
+-'  21  77  ~/dashboard-queue-deployment.yaml
+|4,39,21,77,1767946293,"~/dashboard-queue-deployment.yaml"
+-'  21  77  ~/dashboard-queue-deployment.yaml
+|4,39,21,77,1767946293,"~/dashboard-queue-deployment.yaml"
+-'  1  0  ~/dashboard-queue-deployment.yaml
+|4,39,1,0,1767945975,"~/dashboard-queue-deployment.yaml"
+-'  1  0  ~/dashboard-queue-deployment.yaml
+|4,39,1,0,1767945975,"~/dashboard-queue-deployment.yaml"
+-'  1  0  ~/dashboard-queue-deployment.yaml
+|4,39,1,0,1767945975,"~/dashboard-queue-deployment.yaml"
+-'  1  0  ~/dashboard-queue-deployment.yaml
+|4,39,1,0,1767945975,"~/dashboard-queue-deployment.yaml"
+-'  1  0  ~/dashboard-queue-deployment.yaml
+|4,39,1,0,1767945975,"~/dashboard-queue-deployment.yaml"
+-'  1  0  ~/dashboard-queue-deployment.yaml
+|4,39,1,0,1767945975,"~/dashboard-queue-deployment.yaml"
+-'  1  0  ~/dashboard-queue-deployment.yaml
+|4,39,1,0,1767945975,"~/dashboard-queue-deployment.yaml"
+-'  1  0  ~/dashboard-queue-deployment.yaml
+|4,39,1,0,1767945975,"~/dashboard-queue-deployment.yaml"
+-'  1  0  ~/dashboard-queue-deployment.yaml
+|4,39,1,0,1767945975,"~/dashboard-queue-deployment.yaml"
+-'  1  0  ~/dashboard-queue-deployment.yaml
+|4,39,1,0,1767945975,"~/dashboard-queue-deployment.yaml"
+-'  1  0  ~/dashboard-queue-deployment.yaml
+|4,39,1,0,1767945975,"~/dashboard-queue-deployment.yaml"
+-'  1  0  ~/dashboard-queue-deployment.yaml
+|4,39,1,0,1767945975,"~/dashboard-queue-deployment.yaml"
+-'  1  0  ~/dashboard-queue-deployment.yaml
+|4,39,1,0,1767945975,"~/dashboard-queue-deployment.yaml"
+-'  1  0  ~/dashboard-queue-deployment.yaml
+|4,39,1,0,1767945975,"~/dashboard-queue-deployment.yaml"
+-'  1  0  ~/dashboard-queue-deployment.yaml
+|4,39,1,0,1767945975,"~/dashboard-queue-deployment.yaml"
+-'  1  0  ~/dashboard-queue-deployment.yaml
+|4,39,1,0,1767945975,"~/dashboard-queue-deployment.yaml"
+-'  1  0  ~/dashboard-queue-deployment.yaml
+|4,39,1,0,1767945975,"~/dashboard-queue-deployment.yaml"
+-'  1  0  ~/dashboard-queue-deployment.yaml
+|4,39,1,0,1767945975,"~/dashboard-queue-deployment.yaml"
+-'  1  0  ~/dashboard-queue-deployment.yaml
+|4,39,1,0,1767945975,"~/dashboard-queue-deployment.yaml"
+-'  1  0  ~/dashboard-queue-deployment.yaml
+|4,39,1,0,1767945975,"~/dashboard-queue-deployment.yaml"
+-'  1  0  ~/dashboard-queue-deployment.yaml
+|4,39,1,0,1767945975,"~/dashboard-queue-deployment.yaml"
+-'  1  0  ~/dashboard-queue-deployment.yaml
+|4,39,1,0,1767945975,"~/dashboard-queue-deployment.yaml"
+-'  8  2  ~/git_repos/com.wisecan.queue.api
+|4,39,8,2,1767945673,"~/git_repos/com.wisecan.queue.api"
+-'  8  2  ~/git_repos/com.wisecan.queue.api
+|4,39,8,2,1767945673,"~/git_repos/com.wisecan.queue.api"
+-'  8  2  ~/git_repos/com.wisecan.queue.api
+|4,39,8,2,1767945673,"~/git_repos/com.wisecan.queue.api"
+-'  8  2  ~/git_repos/com.wisecan.queue.api
+|4,39,8,2,1767945673,"~/git_repos/com.wisecan.queue.api"
+-'  8  2  ~/git_repos/com.wisecan.queue.api
+|4,39,8,2,1767945673,"~/git_repos/com.wisecan.queue.api"
+-'  8  2  ~/git_repos/com.wisecan.queue.api
+|4,39,8,2,1767945673,"~/git_repos/com.wisecan.queue.api"
+-'  8  2  ~/git_repos/com.wisecan.queue.api
+|4,39,8,2,1767945673,"~/git_repos/com.wisecan.queue.api"
+-'  8  2  ~/git_repos/com.wisecan.queue.api
+|4,39,8,2,1767945673,"~/git_repos/com.wisecan.queue.api"
+-'  8  2  ~/git_repos/com.wisecan.queue.api
+|4,39,8,2,1767945673,"~/git_repos/com.wisecan.queue.api"
+-'  8  2  ~/git_repos/com.wisecan.queue.api
+|4,39,8,2,1767945673,"~/git_repos/com.wisecan.queue.api"
+-'  8  2  ~/git_repos/com.wisecan.queue.api
+|4,39,8,2,1767945673,"~/git_repos/com.wisecan.queue.api"
+-'  8  2  ~/git_repos/com.wisecan.queue.api
+|4,39,8,2,1767945673,"~/git_repos/com.wisecan.queue.api"
+-'  8  2  ~/git_repos/com.wisecan.queue.api
+|4,39,8,2,1767945673,"~/git_repos/com.wisecan.queue.api"
+-'  8  2  ~/git_repos/com.wisecan.queue.api
+|4,39,8,2,1767945673,"~/git_repos/com.wisecan.queue.api"
+-'  8  2  ~/git_repos/com.wisecan.queue.api
+|4,39,8,2,1767945673,"~/git_repos/com.wisecan.queue.api"
+-'  8  2  ~/git_repos/com.wisecan.queue.api
+|4,39,8,2,1767945673,"~/git_repos/com.wisecan.queue.api"
+-'  8  2  ~/git_repos/com.wisecan.queue.api
+|4,39,8,2,1767945673,"~/git_repos/com.wisecan.queue.api"
+-'  8  2  ~/git_repos/com.wisecan.queue.api
+|4,39,8,2,1767945673,"~/git_repos/com.wisecan.queue.api"
+-'  8  2  ~/git_repos/com.wisecan.queue.api
+|4,39,8,2,1767945673,"~/git_repos/com.wisecan.queue.api"
+-'  8  2  ~/git_repos/com.wisecan.queue.api
+|4,39,8,2,1767945673,"~/git_repos/com.wisecan.queue.api"
+-'  8  2  ~/git_repos/com.wisecan.queue.api
+|4,39,8,2,1767945673,"~/git_repos/com.wisecan.queue.api"
+-'  8  2  ~/git_repos/com.wisecan.queue.api
+|4,39,8,2,1767945673,"~/git_repos/com.wisecan.queue.api"
+-'  8  2  ~/git_repos/com.wisecan.queue.api
+|4,39,8,2,1767945673,"~/git_repos/com.wisecan.queue.api"
+-'  8  2  ~/git_repos/com.wisecan.queue.api
+|4,39,8,2,1767945673,"~/git_repos/com.wisecan.queue.api"
+-'  8  2  ~/git_repos/com.wisecan.queue.api
+|4,39,8,2,1767945673,"~/git_repos/com.wisecan.queue.api"
+-'  8  2  ~/git_repos/com.wisecan.queue.api
+|4,39,8,2,1767945673,"~/git_repos/com.wisecan.queue.api"
+-'  8  2  ~/git_repos/com.wisecan.queue.api
+|4,39,8,2,1767945673,"~/git_repos/com.wisecan.queue.api"
+-'  8  2  ~/git_repos/com.wisecan.queue.api
+|4,39,8,2,1767945673,"~/git_repos/com.wisecan.queue.api"
+-'  8  2  ~/git_repos/com.wisecan.queue.api
+|4,39,8,2,1767945673,"~/git_repos/com.wisecan.queue.api"
+-'  8  2  ~/git_repos/com.wisecan.queue.api
+|4,39,8,2,1767945673,"~/git_repos/com.wisecan.queue.api"
+-'  8  2  ~/git_repos/com.wisecan.queue.api
+|4,39,8,2,1767945673,"~/git_repos/com.wisecan.queue.api"
+-'  8  2  ~/git_repos/com.wisecan.queue.api
+|4,39,8,2,1767945673,"~/git_repos/com.wisecan.queue.api"
+-'  8  2  ~/git_repos/com.wisecan.queue.api
+|4,39,8,2,1767945673,"~/git_repos/com.wisecan.queue.api"
+-'  8  2  ~/git_repos/com.wisecan.queue.api
+|4,39,8,2,1767945673,"~/git_repos/com.wisecan.queue.api"
+-'  8  2  ~/git_repos/com.wisecan.queue.api
+|4,39,8,2,1767945673,"~/git_repos/com.wisecan.queue.api"
+-'  8  2  ~/git_repos/com.wisecan.queue.api
+|4,39,8,2,1767945673,"~/git_repos/com.wisecan.queue.api"
+-'  8  2  ~/git_repos/com.wisecan.queue.api
+|4,39,8,2,1767945673,"~/git_repos/com.wisecan.queue.api"
+-'  8  2  ~/git_repos/com.wisecan.queue.api
+|4,39,8,2,1767945673,"~/git_repos/com.wisecan.queue.api"
+-'  8  2  ~/git_repos/com.wisecan.queue.api
+|4,39,8,2,1767945673,"~/git_repos/com.wisecan.queue.api"
+-'  8  2  ~/git_repos/com.wisecan.queue.api
+|4,39,8,2,1767945673,"~/git_repos/com.wisecan.queue.api"
+-'  8  2  ~/git_repos/com.wisecan.queue.api
+|4,39,8,2,1767945673,"~/git_repos/com.wisecan.queue.api"
+-'  8  2  ~/git_repos/com.wisecan.queue.api
+|4,39,8,2,1767945673,"~/git_repos/com.wisecan.queue.api"
+-'  8  2  ~/git_repos/com.wisecan.queue.api
+|4,39,8,2,1767945673,"~/git_repos/com.wisecan.queue.api"
+
+# 파일내의 마크 히스토리 (새것부터 오래된 순):
+
+> ~/dashboard-api-deployment.yaml
+	*	1768867822	0
+	"	16	24
+	^	16	27
+	.	16	26
+	+	6	12
+	+	28	25
+	+	21	78
+	+	34	153
+	+	16	29
+	+	16	28
+	+	17	0
+	+	16	24
+	+	21	77
+	+	34	90
+	+	33	35
+	+	34	131
+	+	34	234
+	+	36	0
+	+	34	19
+	+	33	24
+	+	37	8
+	+	23	33
+	+	52	16
+	+	53	21
+	+	52	15
+	+	23	32
+	+	16	26
+
+> ~/dashboard-queue-deployment.yaml
+	*	1768813951	0
+	"	21	77
+	^	21	78
+	.	21	77
+	+	22	9
+	+	21	77
+
+> ~/dashboard-queue-ingress.yaml
+	*	1768813936	0
+	"	1	0
+
+> ~/git_repos/com.wisecan.dashboard.api/docker_image_name
+	*	1767840000	0
+	"	1	0
+
+> ~/git_repos/com.wisecan.dashboard.api/docker_build.sh
+	*	1767839763	0
+	"	5	13
+	^	5	14
+	.	5	13
+	+	5	13
+
+> ~/nodered-deployment.yaml
+	*	1765844133	0
+	"	16	26
+	^	16	27
+	.	17	0
+	+	2	0
+	+	17	0
+
+> ~/git_repos/com.wisecan.dashboard.api/src/main/resources/application.properties
+	*	1765779829	0
+	"	1	0
+
+> ~/webpush-deployment.yaml
+	*	1762481962	0
+	"	1	0
+
+> ~/git_repos/com.wisecan.auto.route/deploy-auto-router.sh
+	*	1761899765	0
+	"	11	25
+	^	11	26
+	.	11	26
+	+	11	26
+
+> ~/git_repos/com.wisecan.dashboard.ux/build_push_redeploy.sh
+	*	1761899640	0
+	"	7	25
+	^	7	26
+	.	7	25
+	+	7	25
+
+> ~/nodereddata/settings.mjs
+	*	1761706847	0
+	"	1	0
+
+> ~/nodereddata/settings.js
+	*	1761705995	0
+	"	85	2
+	^	85	94
+	.	85	0
+	+	85	1
+	+	84	73
+	+	85	0
+	+	84	4
+	+	85	0
+	+	84	77
+	+	85	91
+	+	85	0
+
+> ~/nodered-practice-deployment.yaml
+	*	1761703879	0
+	"	1	0
+
+> ~/nodered-ingress.yaml
+	*	1761703867	0
+	"	1	0
+
+> ~/git_repos/build_push_redeploy.sh
+	*	1761554474	0
+	"	1	0
+
+> ~/dashboard-ux-ingress.yaml
+	*	1760928586	0
+	"	7	51
+	^	7	52
+	.	8	0
+	+	6	52
+	+	7	1
+	+	7	132
+	+	7	136
+	+	7	55
+	+	7	51
+	+	8	0
+
+> ~/dashboard-ux-ingress
+	*	1760928456	0
+	"	1	0
+
+> ~/cluster-issuer.yaml
+	*	1760924463	0
+	"	1	0
+
+> ~/dashboard-ux-deployment-dev.yaml
+	*	1760924429	0
+	"	1	0
+
+> ~/dashboard-ux-deployment.yaml
+	*	1760924391	0
+	"	1	0

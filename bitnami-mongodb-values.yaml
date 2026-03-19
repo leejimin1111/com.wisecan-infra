@@ -1,0 +1,3 @@
+apersistence:
+  enabled: true
+  existingClaim: dashboard-mongo-pvc

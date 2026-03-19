@@ -1,0 +1,32 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: route-ingress
+  annotations:
+    traefik.ingress.kubernetes.io/router.middlewares: default-allow-cors@kubernetescrd
+    cert-manager.io/cluster-issuer: letsencrypt-http
+spec:
+  ingressClassName: traefik
+  rules:
+    - host: route.wisecan.com
+      http:
+        paths:
+          - path: /api/
+            pathType: Prefix
+            backend:
+              service:
+                name: nodered-service
+                port:
+                  number: 80
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: route-service
+                port:
+                  number: 80
+  tls:
+    - hosts:
+        - route.wisecan.com
+      secretName: route-tls
+
