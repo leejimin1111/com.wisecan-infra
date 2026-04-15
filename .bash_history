@@ -1,75 +1,3 @@
-telnet 58.229.183.250 5001
-telnet 58.229.183.250 3006
-telnet 58.229.183.250 3306
-k get svc
-exit
-k describe ingress auto-router-ingress
-exit
-ll
-k get svc
-k get ingress
-k get certs
-exit
-ll
-exit
-ll
-cd git_repos/
-ll
-ps pords
-ps pord
-ll
-docker ps
-kubectl get pods
-kubectl get pods -A -o wide
-cd ../
-k get pods
-ll
-k get pods
-k get netpol -A
-k port-forward deploy/dashboard-api 8080:8080
-ll
-cd git_repos/
-ll
-cd com.wisecan.auto.route/
-ll
-./deploy-auto-router.sh 
-ll
-vi docker_image_name 
-ll
-cd ../../
-docker ps
-k get pods
-ll
-vi nodered-deployment.yal
-vi nodered-deployment.yaml 
-get pods -l app=nodered -w
-k get pods -l app=nodered -w
-k  logs -l app=nodered --tail=200 --since=5m
-k run curl-tmp --rm -it --image=curlimages/curl --restart=Never -- \
-ll
-k rollout restart deploy/nodered
-k rollout status deploy/nodered --timeout=120s
-k get pods -l app=nodered -o wide
-get  get svc -l app=nodered -o wide
-k get svc -l app=nodered -o wide
-ll
-get git_repos/
-ll
-k get pord
-
-k get pods 
-kubectl get deploy auto-router-deployment \
-k get deploy auto-router-deployment   -o jsonpath='{.spec.template.spec.containers[0].image}'; echo
-k get pods 
-k 
-k logs auto-router-deployment-79f8cdbdfc-fdgj7 -f --since=1h --tail=200 --timestamps
-ll
-nslookup dashboard.wisecan.com
-curl -sI https://dashboard.wisecan.com/admin
-curl -sIL https://dashboard.wisecan.com/admin
-curl -sI http://auto-route.wisecan.com/
-k get 
-k get pods 
 curl -sI https://monitor.wisecan.com/sign-in
 IP=$(dig +short monitor.wisecan.com | head -n1); echo "$IP"
 nc -vz -w5 1.234.42.132 443
@@ -998,3 +926,75 @@ cd ../../
 ll
 k get pods
 exit
+ll
+ls
+cd ../../
+ll
+cd home/
+cd dashboard/
+ll
+cd git_repos/
+ll
+cd com.wisecan.dashboard.ux/
+ll
+./build_push_redeploy.sh 
+ll
+./build_push_redeploy.sh
+vi build_push_redeploy.sh 
+sudo usermod -aG docker dashboard
+su -
+exit
+ll
+cd ../../home/
+ll
+cd dashboard/
+ll
+cd git_repos/
+ll
+cd com.wisecan.dashboard.ux/
+ll
+./build_push_redeploy.sh 
+vi build_push_redeploy.sh 
+mv build_push_redeploy.sh build_push_redeploy.sh_back
+ll
+ll
+cp build_push_redeploy.sh_back build_push_redeploy.sh
+ll
+vi build_push_redeploy.sh
+./build_push_redeploy.sh
+git pull origin main
+git pull origin main
+ll
+mv build_push_redeploy.sh_dashboard
+ll
+mv build_push_redeploy.sh build_push_redeploy.sh_dash
+ll
+mv build_push_redeploy.sh_back build_push_redeploy.sh
+ll
+git pull origin main
+cd ../
+ll
+cd ../
+ll
+git pull origin main
+git pull origin main
+git pull origin main
+git pull origin main
+d an exception for this directory, call:
+        git config --global --add safe.directory /home/dashboard
+[dashboard@DEV132 ~]$ git pull origin main
+fatal: detected dubious ownership in repository at '/home/dashboard'
+To add an exception for this directory, call:
+        git config --global --add safe.directory /home/dashboard
+[dashboard@DEV132 ~]$
+git config --global --add safe.directory /home/dashboard
+git pull origin main
+ls -la /home/dashboard/.git/
+sudo chown -R dashboard:dashboard /home/dashboard/.git
+git pull origin main
+ll
+cd git_repos/
+ll
+cd com.wisecan.dashboard.ux/
+git pull origin main
+git pull origin main

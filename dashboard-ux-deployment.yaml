@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: dashboard-ux
-          image: registry.wisecan.com/com.wisecan.dashboard.ux:20260129113627
+          image: registry.wisecan.com/com.wisecan.dashboard.ux:20260330114911
           ports:
             - containerPort: 3000
           
